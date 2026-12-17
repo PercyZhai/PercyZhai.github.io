@@ -2,15 +2,6 @@
 = Publications
 
 == Published Papers
-- Simultaneous Inference for Covariance and Precision Matrices of Long-Range Dependent Time Series \n
-  *Percy S. Zhai*, Mladen Kolar, and Wei Biao Wu (2026) \n
-  /IEEE Transactions on Information Theory/, 72(6): 4246--4296 \n
-  [https://doi.org/10.1109/TIT.2026.3685246 Paper] | [https://arxiv.org/abs/2604.16219 arXiv] | [https://github.com/PercyZhai/GA-Experiments Code]
-
-- High-dimensional Gaussian Graphical Model Testing for Long-Memory Time Series \n
-  *Percy S. Zhai*, Ping-Shou Zhong, and Wei Biao Wu (2026) \n
-  /The 40th Annual Conference on Neural Information Processing Systems (NeurIPS)/ \n
-  [https://arxiv.org/abs/2609.30565 arXiv] | [https://github.com/PercyZhai/time-series-GGM-test Code]
 
 - Valid and Efficient Split Conformal Regression for Time Series \n
   *Percy S. Zhai*, Maggie Cheng, and Wei Biao Wu (2027) \n
@@ -21,6 +12,16 @@
   *Percy S. Zhai*, Maggie Cheng, and Wei Biao Wu (2027) \n
   Accepted to /the 15th International Conference on Learning Representations (ICLR)/ \n
   [https://arxiv.org/abs/2609.33868 arXiv]
+
+- High-dimensional Gaussian Graphical Model Testing for Long-Memory Time Series \n
+  *Percy S. Zhai*, Ping-Shou Zhong, and Wei Biao Wu (2026) \n
+  /The 40th Annual Conference on Neural Information Processing Systems (NeurIPS)/ \n
+  [https://arxiv.org/abs/2609.30565 arXiv] | [https://github.com/PercyZhai/time-series-GGM-test Code]
+
+- Simultaneous Inference for Covariance and Precision Matrices of Long-Range Dependent Time Series \n
+  *Percy S. Zhai*, Mladen Kolar, and Wei Biao Wu (2026) \n
+  /IEEE Transactions on Information Theory/, 72(6): 4246--4296 \n
+  [https://doi.org/10.1109/TIT.2026.3685246 Paper] | [https://arxiv.org/abs/2604.16219 arXiv] | [https://github.com/PercyZhai/GA-Experiments Code]
 
 - Conditional Flow Matching for Bayesian Posterior Inference \n
   *Percy S. Zhai*\*, Sowon Jeong\*, and Veronika Ročková (2026) \n
@@ -50,9 +51,10 @@
 
 - Two-way Guidance: Simultaneous Learning of Summary Statistics for Generative Bayes \n
   *Percy S. Zhai*, Max Pachman, Peverel Shipley, and Jungeum Kim (2026) \n
-  Submitted \n
   [https://arxiv.org/abs/2610.12850 arXiv]
 
 - Graphical Fairness in Time Series: Simultaneous Inference under Long-range Dependence \n
-  *Percy S. Zhai*, Mladen Kolar, and Wei Biao Wu (2026) \n
-  Submitted
+  *Percy S. Zhai*, Mladen Kolar, and Wei Biao Wu (2026)
+
+- Adaptive Bayesian Predictive Inference in High-dimensional Regression \n
+  Veronika Ročková and *Percy S. Zhai* (2026)

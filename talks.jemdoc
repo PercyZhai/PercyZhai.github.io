@@ -1,6 +1,9 @@
 # jemdoc: menu{MENU}{talks.html}
 = Talks
 
+== High-dimensional Gaussian Graphical Model Testing for Long-Memory Time Series
+- Dec\/2026 -- The 40th Annual Conference on Neural Information Processing Systems (NeurIPS), Atlanta (poster)
+
 == Two-way Guidance: Simultaneous Learning of Summary Statistics for Generative Bayes
 - Nov\/2026 -- University of Chicago Booth, Econometrics and Statistics Student Seminar
 
