@@ -12,6 +12,16 @@
   Accepted to /the 40th Annual Conference on Neural Information Processing Systems (NeurIPS)/ \n
   [https://arxiv.org/abs/2609.30565 arXiv] | [https://github.com/PercyZhai/time-series-GGM-test Code]
 
+- Valid and Efficient Split Conformal Regression for Time Series \n
+  *Percy S. Zhai*, Maggie Cheng, and Wei Biao Wu (2027) \n
+  Accepted to /the 15th International Conference on Learning Representations (ICLR)/ \n
+  [https://arxiv.org/abs/2609.33866 arXiv]
+
+- Conformal Coverage for Time Series: Validity and Inference \n
+  *Percy S. Zhai*, Maggie Cheng, and Wei Biao Wu (2027) \n
+  Accepted to /the 15th International Conference on Learning Representations (ICLR)/ \n
+  [https://arxiv.org/abs/2609.33868 arXiv]
+
 - Conditional Flow Matching for Bayesian Posterior Inference \n
   *Percy S. Zhai*\*, Sowon Jeong\*, and Veronika Ročková (2026) \n
   /The 29th International Conference on Artificial Intelligence and Statistics (AISTATS)/, PMLR 300: 2044--2052 \n
@@ -33,16 +43,6 @@
 - Horseshoe Predictive Inference \n
   *Percy S. Zhai* and Veronika Ročková (2026) \n
   [https://arxiv.org/abs/2604.16661 arXiv]
-
-- Valid and Efficient Split Conformal Regression for Time Series \n
-  *Percy S. Zhai*, Maggie Cheng, and Wei Biao Wu (2026) \n
-  Submitted \n
-  [https://arxiv.org/abs/2609.33866 arXiv]
-
-- Conformal Coverage of Time Series: Validity and Inference \n
-  *Percy S. Zhai*, Maggie Cheng, and Wei Biao Wu (2026) \n
-  Submitted \n
-  [https://arxiv.org/abs/2609.33868 arXiv]
 
 - Possibilistic Radial Transport for Approximate IM Inference \n
   Jungeum Kim and *Percy S. Zhai* (2026) \n
